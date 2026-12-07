@@ -1,5 +1,5 @@
 trainer:
-  max_epochs: 55
+  max_epochs: 22
   check_val_every_n_epoch: 1
   log_every_n_steps: 10
   logger:
@@ -23,7 +23,7 @@ model:
       class_path: models.ease_vit.EASEViT
       init_args:
         num_q: 100
-        fusion_at_blocks: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+        fusion_at_blocks: [8, 9, 10, 11]
         late_fusion: True
         encoder:
           class_path: models.encoders.vit.ViT
